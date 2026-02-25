@@ -1,0 +1,21 @@
+{
+  "XGBoost": {
+    "model": "XGBoost",
+    "auc_roc": 0.9782,
+    "auc_pr": 0.8439,
+    "f1_fraud": 0.8272,
+    "precision": 0.8495,
+    "recall": 0.8061,
+    "threshold": 0.9555
+  },
+  "LightGBM": {
+    "model": "LightGBM",
+    "auc_roc": 0.9771,
+    "auc_pr": 0.8677,
+    "f1_fraud": 0.829,
+    "precision": 0.8421,
+    "recall": 0.8163,
+    "threshold": 0.9014
+  },
+  "best": "LightGBM"
+}
